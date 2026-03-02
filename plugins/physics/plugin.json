@@ -1,0 +1,9 @@
+{
+  "id": "physics",
+  "name": "Physics",
+  "version": "1.0.0",
+  "entry": "plugin.py",
+  "description": "2D physics world plugin with controllable rigid bodies",
+  "author": "sandbox",
+  "sandboxVersion": ">=1.0.0"
+}

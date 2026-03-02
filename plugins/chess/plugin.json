@@ -1,0 +1,9 @@
+{
+  "id": "chess",
+  "name": "Chess",
+  "version": "0.1.0",
+  "entry": "plugin.py",
+  "description": "Chess simulation plugin controllable by AI",
+  "author": "sandbox",
+  "sandboxVersion": ">=1.0.0"
+}

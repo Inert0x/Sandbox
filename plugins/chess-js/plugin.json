@@ -1,0 +1,9 @@
+{
+  "id": "chess-js",
+  "name": "Chess (JS)",
+  "version": "0.1.0",
+  "entry": "index.js",
+  "description": "Chess simulation plugin implemented in JavaScript",
+  "author": "sandbox",
+  "sandboxVersion": ">=1.0.0"
+}
